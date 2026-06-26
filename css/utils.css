@@ -1,0 +1,16 @@
+.flex-all-center{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+   
+
+}
+.btn{
+    padding: 5px 10px;
+    border: 2px solid white;
+    color:white;
+    border-radius: 7px;
+    cursor:pointer;
+    background: var(--main-bg-color);
+    font-family:  "Lato", sans-serif;
+}
